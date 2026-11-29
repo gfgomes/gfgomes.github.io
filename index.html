@@ -1,104 +1,185 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio Gabriel Gomes</title>
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,700;0,900;1,300;1,700;1,900&display=swap" rel="stylesheet">
-  <!-- Dev Icon Fonts -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@master/devicon.min.css">
-  <!-- CSS do Projeto -->
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Gabriel Fernandes Gomes — Engenheiro de Software, Análise de Sistemas e Desenvolvimento Agêntico.">
+  <meta name="author" content="Gabriel Fernandes Gomes">
+  <title>Gabriel Fernandes Gomes</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <main id="container">
-    <aside id="bio-container">
-      <h2>Gabriel Gomes</h2>
-      <img id="bio-image" src="img/Eu 555.jpg" alt="Gabriel Gomes">
-      <p>Olá, meu nome é Gabriel Gomes e sou <span class="highlight">Desenvolvedor FullStack</span>.</p>
-      <p id="welcome-text">Seja bem-vindo!</p>
-      <ul id="social-container">
-        <li><a href="#" target="_blank"><ion-icon name="logo-facebook"></ion-icon></a></li>
-        <li><a href="#" target="_blank"><ion-icon name="logo-linkedin"></ion-icon></a></li>
-        <li><a href="#" target="_blank"><ion-icon name="logo-instagram"></ion-icon></a></li>
-      </ul>
-      <div id="email-container">
-        <ion-icon name="mail-outline"></ion-icon><a href="mailto:gabriel.fgomes@gmail.com">gabriel.fgomes@gmail.com</a>
+  <main class="container">
+    <header class="site-header">
+      <div class="title-row">
+        <h1><a href="./">Gabriel Fernandes Gomes</a></h1>
+        <nav class="lang-switch" aria-label="Idioma / Language">
+          <button type="button" data-lang-btn="pt" class="active" aria-pressed="true">PT</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </nav>
       </div>
-    </aside>
-    <section id="about-container">
-      <h1 id="name">Gabriel Gomes</h1>
-      <p id="title"><span class="highlight">Desenvolvedor FullStack</span></p>
+      <p class="subtitle" data-lang="pt">Engenheiro de Software · Análise de Sistemas &amp; Desenvolvimento Agêntico</p>
+      <p class="subtitle" data-lang="en" hidden>Software Engineer · Systems Architecture &amp; Agentic Development</p>
+    </header>
 
-      <p class="description">
-        Olá! Sou um desenvolvedor fullstack web e mobile, e <span class="highlight">adoro estar envolvido desde o nascimento da ideia até a entrega final do projeto</span>.
+    <section class="intro" data-lang="pt">
+      <p>
+        Mais de 15 anos projetando, construindo e modernizando sistemas corporativos de missão crítica nos setores público e privado.
       </p>
-      <p class="description">
-        <span class="highlight">Trabalho tanto na parte visível para o usuário quanto nos bastidores</span>, e sou apaixonado por tecnologia. Todos os dias, busco aprender e evoluir para poder contribuir com códigos cada vez melhores. Estou sempre pronto para novos desafios e oportunidades de crescimento. 
+      <p>
+        Atualmente atuo no time de inovação judicial do <strong>TJRS</strong>, na evolução do ecossistema <strong>eproc</strong> com PHP, Python, <strong>Model Context Protocol (MCP)</strong> e <strong>Spec-Driven Development (SDD)</strong>, além de integrar o GT nacional de governança para desenvolvimento agêntico seguro.
       </p>
-      <a href="#" id="btn-projects"><ion-icon name="share-social-outline"></ion-icon> <span>Ver Projetos</span></a>
-      <h2 id="skills-section-title">Minhas Skills</h2>
-      <p class="description">Conheça as tecnologias que domino:</p>
-      <div id="skills-container">
-        <div class="skills-box">
-          <p class="skills-title">Front-end</p>
-          <i class="devicon-html5-plain colored"></i>
-          <i class="devicon-css3-plain colored"></i>
-          <i class="devicon-javascript-plain colored"></i>
-          <i class="devicon-blazor-original colored"></i>
-          <i class="devicon-typescript-plain colored"></i>
-        </div>
-        <div class="skills-box">
-          <p class="skills-title">Back-end</p>
-          <i class="devicon-php-plain colored"></i>
-          <i class="devicon-nodejs-plain colored"></i>
-          <i class="devicon-python-plain colored"></i>          
-          <i class="devicon-csharp-plain colored"></i>
-        </div>
-        <div class="skills-box">
-          <p class="skills-title">Databases</p>
-          <i class="devicon-mysql-plain colored"></i>
-          <i class="devicon-mongodb-plain colored"></i>
-          <i class="devicon-microsoftsqlserver-plain colored"></i>
-        </div>
-        <div class="skills-box">
-          <p class="skills-title">Front-end Frameworks</p>
-          <i class="devicon-react-plain colored"></i>
-          <i class="devicon-vuejs-plain colored"></i>
-        </div>
-        <div class="skills-box">
-          <p class="skills-title">Back-end Frameworks</p>
-          <i class="devicon-laravel-plain colored"></i>
-          <i class="devicon-django-plain colored"></i>
-          <i class="devicon-dotnetcore-plain colored"></i>
-          <i class="devicon-flask-original-wordmark"></i>
-          <i class="devicon-fastapi-plain colored"></i>
-        </div>
-        <div class="skills-box">
-          <p class="skills-title">Mobile Frameworks</p>
-          <i class="devicon-flutter-plain colored"></i>
-        </div>
-        <div class="skills-box">
-          <p class="skills-title">Tools</p>
-          <i class="devicon-linux-plain"></i>
-          <i class="devicon-docker-plain colored"></i>
-          <i class="devicon-azuredevops-plain colored"></i>
-          <i class="devicon-git-plain-wordmark colored"></i>
-          <i class="devicon-github-original-wordmark"></i>
-          <i class="devicon-azure-plain colored"></i>
-          <i class="devicon-amazonwebservices-plain-wordmark colored"></i>
-          <i class="devicon-figma-plain colored"></i>
-        </div>
-      </div>
     </section>
+
+    <section class="intro" data-lang="en" hidden>
+      <p>
+        Over 15 years designing, building, and modernizing mission-critical corporate systems across the public and private sectors.
+      </p>
+      <p>
+        Currently on the judicial innovation team at <strong>TJRS</strong> (Porto Alegre, Brazil), evolving the <strong>eproc</strong> ecosystem with PHP, Python, <strong>Model Context Protocol (MCP)</strong>, and <strong>Spec-Driven Development (SDD)</strong>, while representing the court in the national working group on safe agentic engineering governance.
+      </p>
+    </section>
+
+    <hr>
+
+    <section class="section" data-lang="pt">
+      <h2>Trajetória</h2>
+      <ul class="timeline">
+        <li>
+          <span class="period">2025 – atual</span>
+          <span class="role"><strong>TJRS</strong> — Analista de TI · Inovação Judicial (eproc, MCP, SDD, GAIA Assistente)</span>
+        </li>
+        <li>
+          <span class="period">2024 – 2025</span>
+          <span class="role"><strong>SAMAE Caxias do Sul</strong> — Líder Técnico de Desenvolvimento (.NET 8, Flutter, Clean Architecture, Kanban/MDMS)</span>
+        </li>
+        <li>
+          <span class="period">2017 – 2024</span>
+          <span class="role"><strong>IFRS</strong> — Coordenador de TI, Infraestrutura &amp; Professor Substituto (Ensino Técnico, Superior e Pós)</span>
+        </li>
+        <li>
+          <span class="period">2007 – 2016</span>
+          <span class="role"><strong>Setor Privado</strong> — Engenharia de Software Corporativa (C#/.NET, APIs, TDD/DDD, Scrum)</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" data-lang="en" hidden>
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li>
+          <span class="period">2025 – now</span>
+          <span class="role"><strong>TJRS</strong> — IT Systems Analyst · Judicial Innovation (eproc, MCP, SDD, GAIA Assistant)</span>
+        </li>
+        <li>
+          <span class="period">2024 – 2025</span>
+          <span class="role"><strong>SAMAE Caxias do Sul</strong> — Tech Lead (.NET 8, Flutter, Clean Architecture, Kanban/MDMS)</span>
+        </li>
+        <li>
+          <span class="period">2017 – 2024</span>
+          <span class="role"><strong>IFRS</strong> — IT &amp; Infrastructure Coordinator, IT Instructor (Technical, Undergrad &amp; Grad)</span>
+        </li>
+        <li>
+          <span class="period">2007 – 2016</span>
+          <span class="role"><strong>Private Sector</strong> — Enterprise Software Engineering (C#/.NET, APIs, TDD/DDD, Scrum)</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" data-lang="pt">
+      <h2>Foco Técnico</h2>
+      <dl class="focus-list">
+        <dt>Engenharia &amp; Arquitetura</dt>
+        <dd>C#/.NET, Python, PHP, Clean Architecture, DDD, TDD, Kanban (KMP)</dd>
+        <dt>Engenharia Agêntica</dt>
+        <dd>Model Context Protocol (MCP), Spec-Driven Development (SDD), Harness &amp; Skills</dd>
+        <dt>Plataforma &amp; Governança</dt>
+        <dd>Docker, Azure DevOps, Keycloak, SonarQube, Governança de TI</dd>
+      </dl>
+    </section>
+
+    <section class="section" data-lang="en" hidden>
+      <h2>Technical Focus</h2>
+      <dl class="focus-list">
+        <dt>Engineering &amp; Architecture</dt>
+        <dd>C#/.NET, Python, PHP, Clean Architecture, DDD, TDD, Kanban (KMP)</dd>
+        <dt>Agentic Engineering</dt>
+        <dd>Model Context Protocol (MCP), Spec-Driven Development (SDD), Harness &amp; Skills</dd>
+        <dt>Platform &amp; Governance</dt>
+        <dd>Docker, Azure DevOps, Keycloak, SonarQube, IT Governance</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <section class="links" aria-label="Links">
+      <ul class="link-list">
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          <a href="https://github.com/gfgomes" rel="me noopener">https://github.com/gfgomes</a>
+        </li>
+        <!-- LinkedIn: descomente e ajuste o slug assim que personalizar a URL no LinkedIn
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+          </svg>
+          <a href="https://www.linkedin.com/in/gfgomes" rel="me noopener">https://www.linkedin.com/in/gfgomes</a>
+        </li>
+        -->
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <a href="mailto:gabriel.fgomes@gmail.com">gabriel.fgomes@gmail.com</a>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <footer class="site-footer">
+      <span data-lang="pt">Porto Alegre, RS</span>
+      <span data-lang="en" hidden>Porto Alegre, RS, Brazil</span>
+    </footer>
   </main>
-  <!-- Ion Icons -->
-  <script src="https://unpkg.com/ionicons@5.1.2/dist/ionicons.js"></script>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('[data-lang-btn]');
+      var nodes = document.querySelectorAll('[data-lang]');
+
+      function setLang(lang) {
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+        nodes.forEach(function (el) {
+          el.hidden = el.getAttribute('data-lang') !== lang;
+        });
+        buttons.forEach(function (btn) {
+          var active = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        try { localStorage.setItem('site-lang', lang); } catch (e) {}
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-lang-btn'));
+        });
+      });
+
+      try {
+        var saved = localStorage.getItem('site-lang');
+        if (saved === 'en' || saved === 'pt') setLang(saved);
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>
-
-
-
-
